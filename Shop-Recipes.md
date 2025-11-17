@@ -1,5 +1,7 @@
 Below is an example of a normal book that can be used as a catalog. When placed inside the Shop block will allow the player to buy and sell using there balance. ItemStack is used as the catalog allows for data components to be used 
 
+These files go inside data/namespace/catalogs
+
 ```js
 {
   "catalog": { 
