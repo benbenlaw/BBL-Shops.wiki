@@ -1,1 +1,1 @@
-Welcome to the BBL-Shops wiki!
+Welcome to the BBL-Shops wiki! BBL Shops allows you to create a catlog item using any item in the game. These catalogs can be used to buy and sell items. BBL Shops also adds Loot Pinatas as well 
