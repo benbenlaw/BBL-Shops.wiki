@@ -28,3 +28,15 @@ BBL Shops also have the option of using traders. The trader field is added inste
   "trader": "minecraft:crafting_table"
 }
 ```
+
+The Traders can also have custom names these are defined inside a data map using the block and a list of names 
+```json
+{
+  "values": {
+    "minecraft:crafting_table": [
+      "Borris",
+      "Claymore"
+    ]
+  }
+}
+```
