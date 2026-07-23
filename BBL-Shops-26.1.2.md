@@ -29,7 +29,7 @@ BBL Shops also have the option of using traders. The trader field is added inste
 }
 ```
 
-The Traders can also have custom names these are defined inside a data map using the block and a list of names 
+The Traders can also have custom names these are defined inside a data map using the block and a list of names. Traders with custom names can also have custom textures. These textures are saved in assets/shops/entity/trader/borris.png. Use lowercase in place of uppercase in names here and _ instead of space eg a trader called Mr Graystone will be saved assets/shops/entity/trader/mr_graystone.png
 ```json
 {
   "values": {
