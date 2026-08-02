@@ -15,7 +15,7 @@ Adding shop recipes work like most other recipes. Simply define the item stack (
 ```
 
 ## Traders
-BBL Shops also have the option of using traders. The trader field is added instead. This field is the block that the Trader entity has to be near to offer this trade. You must tag this block to the shops:shop_trader_blocks tag or it will not work. You can also use tiers here as well. Traders can be spawned via command `/summon shops:trader`
+BBL Shops also have the option of using traders. The trader field is added instead. This field is the block that the Trader entity has to be near to offer this trade. You must tag this block to the shops:shop_trader_blocks tag or it will not work. You can also use tiers here as well. Traders can be spawned via command `/summon shops:shop_trader`
 
 ```json
 {
